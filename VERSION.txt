@@ -1,0 +1,8 @@
+finaldemo_updated snapshot
+packed_at: 2026-12-02 01:26:36
+branch: main
+commit: ab3642c
+
+contents: app.py, recommenders.py, evaluate_models.py, generate_data.py,
+          data/, outputs/, README.md, REPORT.md, requirements.txt, .bat launchers
+excluded: .git/, __pycache__/, *.pyc

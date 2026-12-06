@@ -1,0 +1,12 @@
+# Python 虛擬環境與快取 (絕對不要上傳)
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# 系統與編輯器暫存檔
+.DS_Store
+Thumbs.db
+.vscode/
+finaldemo/
